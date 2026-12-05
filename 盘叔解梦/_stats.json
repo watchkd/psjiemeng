@@ -1,0 +1,648 @@
+{
+  "counts": {
+    "T01": 406,
+    "T03": 1549,
+    "T04": 12,
+    "entries_total": 1967,
+    "T06_cards": 15
+  },
+  "bad_lines": {
+    "T01": 0,
+    "T03": 0,
+    "T04": 0,
+    "T06": 0
+  },
+  "derive": {
+    "total": 1549,
+    "ctx_filled": 1549,
+    "terms_filled": 1549,
+    "terms_changed": 1549,
+    "flags": {
+      "原文尾附校注已截去": 319,
+      "梦象与占辞连写，按「者」切分": 42,
+      "无分隔符，梦象段可能含占辞": 184,
+      "梦象段不含「梦」字，疑 OCR 讹字": 4,
+      "梦象段含拉丁字符，OCR 残留": 3,
+      "正文含引号，疑串行/录入残留": 284,
+      "梦象与占辞连写，按占辞判词切分": 69,
+      "正文含现代转述措辞，疑非原文": 2
+    }
+  },
+  "t03_interp_weak": 118,
+  "t01_note_empty_before": 387,
+  "completeness": {
+    "T01": {
+      "record_id": 100.0,
+      "source_title": 100.0,
+      "source_author_or_compiler": 100.0,
+      "source_era": 100.0,
+      "edition_file": 100.0,
+      "juan": 100.0,
+      "page_or_folio": 100.0,
+      "dream_terms_original": 100.0,
+      "dream_terms_normalized": 100.0,
+      "category": 100.0,
+      "dream_context": 100.0,
+      "original_text": 100.0,
+      "traditional_interpretation": 100.0,
+      "traditional_omen": 100.0,
+      "conditions_or_qualifiers": 45.6,
+      "modern_paraphrase": 100.0,
+      "record_kind": 100.0,
+      "textual_confidence": 100.0,
+      "ocr_or_collation_notes": 100.0,
+      "cross_source_conflicts": 0.0,
+      "review_status": 100.0
+    },
+    "T03": {
+      "record_id": 100.0,
+      "source_title": 100.0,
+      "source_author_or_compiler": 100.0,
+      "source_era": 100.0,
+      "edition_file": 100.0,
+      "juan": 0.0,
+      "page_or_folio": 100.0,
+      "dream_terms_original": 100.0,
+      "dream_terms_normalized": 100.0,
+      "category": 92.8,
+      "dream_context": 100.0,
+      "original_text": 100.0,
+      "traditional_interpretation": 100.0,
+      "traditional_omen": 100.0,
+      "conditions_or_qualifiers": 0.0,
+      "modern_paraphrase": 100.0,
+      "record_kind": 100.0,
+      "textual_confidence": 100.0,
+      "ocr_or_collation_notes": 100.0,
+      "cross_source_conflicts": 0.0,
+      "review_status": 100.0
+    },
+    "T04": {
+      "record_id": 100.0,
+      "source_title": 100.0,
+      "source_author_or_compiler": 100.0,
+      "source_era": 100.0,
+      "edition_file": 100.0,
+      "juan": 100.0,
+      "page_or_folio": 0.0,
+      "dream_terms_original": 100.0,
+      "dream_terms_normalized": 100.0,
+      "category": 100.0,
+      "dream_context": 100.0,
+      "original_text": 100.0,
+      "traditional_interpretation": 100.0,
+      "traditional_omen": 100.0,
+      "conditions_or_qualifiers": 100.0,
+      "modern_paraphrase": 100.0,
+      "record_kind": 100.0,
+      "textual_confidence": 100.0,
+      "ocr_or_collation_notes": 100.0,
+      "cross_source_conflicts": 0.0,
+      "review_status": 100.0
+    }
+  },
+  "omen_by_src": {
+    "T01": [
+      [
+        "条件性",
+        185
+      ],
+      [
+        "吉",
+        118
+      ],
+      [
+        "凶",
+        93
+      ],
+      [
+        "不明",
+        9
+      ],
+      [
+        "平",
+        1
+      ]
+    ],
+    "T03": [
+      [
+        "不明",
+        655
+      ],
+      [
+        "吉",
+        613
+      ],
+      [
+        "凶",
+        248
+      ],
+      [
+        "条件性",
+        29
+      ],
+      [
+        "平",
+        4
+      ]
+    ],
+    "T04": [
+      [
+        "平",
+        10
+      ],
+      [
+        "条件性",
+        2
+      ]
+    ]
+  },
+  "omen_total": [
+    [
+      "吉",
+      731
+    ],
+    [
+      "不明",
+      664
+    ],
+    [
+      "凶",
+      341
+    ],
+    [
+      "条件性",
+      216
+    ],
+    [
+      "平",
+      15
+    ]
+  ],
+  "kind_by_src": {
+    "T01": [
+      [
+        "梦象占辞",
+        401
+      ],
+      [
+        "理论论述",
+        5
+      ]
+    ],
+    "T03": [
+      [
+        "梦象占辞",
+        1549
+      ]
+    ],
+    "T04": [
+      [
+        "理论论述",
+        12
+      ]
+    ]
+  },
+  "kind_total": [
+    [
+      "梦象占辞",
+      1950
+    ],
+    [
+      "理论论述",
+      17
+    ]
+  ],
+  "conf_by_src": {
+    "T01": [
+      [
+        "中",
+        406
+      ]
+    ],
+    "T03": [
+      [
+        "中",
+        1549
+      ]
+    ],
+    "T04": [
+      [
+        "中",
+        12
+      ]
+    ]
+  },
+  "review_by_src": {
+    "T01": [
+      [
+        "未复核",
+        406
+      ]
+    ],
+    "T03": [
+      [
+        "未复核",
+        1549
+      ]
+    ],
+    "T04": [
+      [
+        "未复核",
+        12
+      ]
+    ]
+  },
+  "empty_total": {
+    "record_id": 0,
+    "source_title": 0,
+    "source_author_or_compiler": 0,
+    "source_era": 0,
+    "edition_file": 0,
+    "juan": 1549,
+    "page_or_folio": 12,
+    "dream_terms_original": 0,
+    "dream_terms_normalized": 0,
+    "category": 111,
+    "dream_context": 0,
+    "original_text": 0,
+    "traditional_interpretation": 0,
+    "traditional_omen": 0,
+    "conditions_or_qualifiers": 1770,
+    "modern_paraphrase": 0,
+    "record_kind": 0,
+    "textual_confidence": 0,
+    "ocr_or_collation_notes": 0,
+    "cross_source_conflicts": 1967,
+    "review_status": 0
+  },
+  "empty_by_src": {
+    "T01": {
+      "record_id": 0,
+      "source_title": 0,
+      "source_author_or_compiler": 0,
+      "source_era": 0,
+      "edition_file": 0,
+      "juan": 0,
+      "page_or_folio": 0,
+      "dream_terms_original": 0,
+      "dream_terms_normalized": 0,
+      "category": 0,
+      "dream_context": 0,
+      "original_text": 0,
+      "traditional_interpretation": 0,
+      "traditional_omen": 0,
+      "conditions_or_qualifiers": 221,
+      "modern_paraphrase": 0,
+      "record_kind": 0,
+      "textual_confidence": 0,
+      "ocr_or_collation_notes": 0,
+      "cross_source_conflicts": 406,
+      "review_status": 0
+    },
+    "T03": {
+      "record_id": 0,
+      "source_title": 0,
+      "source_author_or_compiler": 0,
+      "source_era": 0,
+      "edition_file": 0,
+      "juan": 1549,
+      "page_or_folio": 0,
+      "dream_terms_original": 0,
+      "dream_terms_normalized": 0,
+      "category": 111,
+      "dream_context": 0,
+      "original_text": 0,
+      "traditional_interpretation": 0,
+      "traditional_omen": 0,
+      "conditions_or_qualifiers": 1549,
+      "modern_paraphrase": 0,
+      "record_kind": 0,
+      "textual_confidence": 0,
+      "ocr_or_collation_notes": 0,
+      "cross_source_conflicts": 1549,
+      "review_status": 0
+    },
+    "T04": {
+      "record_id": 0,
+      "source_title": 0,
+      "source_author_or_compiler": 0,
+      "source_era": 0,
+      "edition_file": 0,
+      "juan": 0,
+      "page_or_folio": 12,
+      "dream_terms_original": 0,
+      "dream_terms_normalized": 0,
+      "category": 0,
+      "dream_context": 0,
+      "original_text": 0,
+      "traditional_interpretation": 0,
+      "traditional_omen": 0,
+      "conditions_or_qualifiers": 0,
+      "modern_paraphrase": 0,
+      "record_kind": 0,
+      "textual_confidence": 0,
+      "ocr_or_collation_notes": 0,
+      "cross_source_conflicts": 12,
+      "review_status": 0
+    }
+  },
+  "dup": {
+    "by_src": {
+      "T01": {
+        "groups": 0,
+        "excess": 0,
+        "same_ms_group": 0,
+        "cross_ms_group": 0
+      },
+      "T03": {
+        "groups": 97,
+        "excess": 110,
+        "same_ms_group": 6,
+        "cross_ms_group": 91
+      },
+      "T04": {
+        "groups": 0,
+        "excess": 0,
+        "same_ms_group": 0,
+        "cross_ms_group": 0
+      }
+    },
+    "all": {
+      "groups": 97,
+      "excess": 110
+    },
+    "detail_sample": {
+      "T01": [],
+      "T03": [
+        {
+          "key": "梦见星者主官事",
+          "ids": [
+            "T03-000004",
+            "T03-000842"
+          ],
+          "ms": [
+            "S.5900",
+            "P.2829"
+          ]
+        },
+        {
+          "key": "梦见流星者宅不安",
+          "ids": [
+            "T03-000005",
+            "T03-001517"
+          ],
+          "ms": [
+            "S.5900",
+            "P.3571V（背）"
+          ]
+        },
+        {
+          "key": "梦见雪下者得官",
+          "ids": [
+            "T03-000006",
+            "T03-001520"
+          ],
+          "ms": [
+            "S.5900",
+            "P.3571V（背）"
+          ]
+        },
+        {
+          "key": "梦见天崩者年大荒",
+          "ids": [
+            "T03-000009",
+            "T03-000759"
+          ],
+          "ms": [
+            "S.5900",
+            "P.3105"
+          ]
+        },
+        {
+          "key": "梦见日月照身大贵",
+          "ids": [
+            "T03-000011",
+            "T03-000840",
+            "T03-001507"
+          ],
+          "ms": [
+            "S.5900",
+            "P.2829",
+            "P.3571V（背）"
+          ]
+        },
+        {
+          "key": "梦见雷雨者得酒肉",
+          "ids": [
+            "T03-000020",
+            "T03-001515"
+          ],
+          "ms": [
+            "S.5900",
+            "P.3571V（背）"
+          ]
+        },
+        {
+          "key": "梦见地陷者宅不安",
+          "ids": [
+            "T03-000022",
+            "T03-001524"
+          ],
+          "ms": [
+            "P.3908",
+            "P.3571V（背）"
+          ]
+        },
+        {
+          "key": "梦见运土人宅大吉",
+          "ids": [
+            "T03-000026",
+            "T03-001531"
+          ],
+          "ms": [
+            "P.3908",
+            "P.3571V（背）"
+          ]
+        }
+      ],
+      "T04": []
+    },
+    "cross_src": []
+  },
+  "t03_category": {
+    "empty": 111,
+    "len_gt3": 872,
+    "fragment": 822,
+    "multi_chapter": 1230
+  },
+  "t03_text_len": {
+    "min": 6,
+    "max": 57,
+    "avg": 12.8
+  },
+  "t03_textlen_gt30": 58,
+  "t03_with_colon": 319,
+  "t01_bridge_typo": 0,
+  "t03_bridge_typo": 4,
+  "t04_pending": 12,
+  "t01_edition_notes": 406,
+  "judgment_or_condition_gap": 1770,
+  "abnormal_record_id": [],
+  "t03_titles": [
+    [
+      "解梦书残卷",
+      603
+    ],
+    [
+      "周公解梦书残卷",
+      461
+    ],
+    [
+      "新集周公解梦书一卷",
+      248
+    ],
+    [
+      "俄藏敦煌写本解梦书残卷",
+      51
+    ],
+    [
+      "占梦书残卷",
+      46
+    ],
+    [
+      "解梦书一卷",
+      37
+    ],
+    [
+      "解梦书一卷残卷",
+      36
+    ],
+    [
+      "先贤周公解梦书一卷并序残卷",
+      28
+    ],
+    [
+      "新集周公解梦书残卷",
+      21
+    ],
+    [
+      "佚类书·占梦",
+      14
+    ],
+    [
+      "敦煌藏文写本《解梦书》",
+      4
+    ]
+  ],
+  "t03_ms": [
+    [
+      "S.620",
+      496
+    ],
+    [
+      "S.2222（正）",
+      354
+    ],
+    [
+      "P.3908",
+      248
+    ],
+    [
+      "P.3281 + S.3685",
+      107
+    ],
+    [
+      "P.3271 等",
+      71
+    ],
+    [
+      "ТX.10787（俄藏）",
+      51
+    ],
+    [
+      "S.2222（背）",
+      37
+    ],
+    [
+      "P.3105",
+      36
+    ],
+    [
+      "P.2829",
+      36
+    ],
+    [
+      "Fragment 8（Ch/Fr.8）",
+      28
+    ],
+    [
+      "P.3571V（背）",
+      28
+    ],
+    [
+      "S.5900",
+      21
+    ],
+    [
+      "P.3990",
+      18
+    ],
+    [
+      "S.2072",
+      14
+    ],
+    [
+      "P.T.55",
+      4
+    ]
+  ],
+  "t06_kind": [
+    [
+      "文化背景",
+      6
+    ],
+    [
+      "理论论述",
+      6
+    ],
+    [
+      "文化背景（传统医学）",
+      2
+    ],
+    [
+      "西方比较",
+      1
+    ]
+  ],
+  "t06_evidence": [
+    [
+      "中（研究者概述，扫描版页码待核）",
+      5
+    ],
+    [
+      "高（东汉子书原文）",
+      4
+    ],
+    [
+      "高（中医经典原文）",
+      2
+    ],
+    [
+      "高（经典原文，制度史公认）",
+      1
+    ],
+    [
+      "高（经典原文）",
+      1
+    ],
+    [
+      "中（西方研究者观点，扫描版页码待核）",
+      1
+    ],
+    [
+      "中高（研究者概述 + 经典原文佐证）",
+      1
+    ]
+  ]
+}
